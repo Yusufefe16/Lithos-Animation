@@ -1,0 +1,11 @@
+<canvas
+  #maskCanvas
+  class="absolute inset-0 pointer-events-none"
+  style="display: none;"
+></canvas>
+
+<div
+  #revealDiv
+  class="absolute inset-0 bg-center bg-cover bg-no-repeat z-30 pointer-events-none"
+  [style.backgroundImage]="'url(' + image + ')'"
+></div>
